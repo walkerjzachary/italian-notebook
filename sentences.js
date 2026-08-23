@@ -1,0 +1,452 @@
+// Sentence practice is cumulative and intentionally starts with highly useful A1 patterns.
+// Proper names are free examples; articles such as un / un' are treated as contextual grammar glue.
+
+export const sentences = [
+  // ---------- A1 ESSENTIALS · SECTION 1: Everyday Essentials ----------
+  // Guided sentence builder (first 8)
+  { level: "A1", category: "Everyday Essentials", english: "My name is {name}.", italian: "Mi chiamo {name}." },
+  { level: "A1", category: "Everyday Essentials", english: "How are you?", italian: "Come stai?" },
+  { level: "A1", category: "Everyday Essentials", english: "I'm well, thank you.", italian: "Sto bene, grazie." },
+  { level: "A1", category: "Everyday Essentials", english: "I would like a coffee, please.", italian: "Vorrei un caffè, per favore." },
+  { level: "A1", category: "Everyday Essentials", english: "I would like water, please.", italian: "Vorrei un'acqua, per favore." },
+  { level: "A1", category: "Everyday Essentials", english: "Hello, my name is {name}.", italian: "Ciao, mi chiamo {name}." },
+  { level: "A1", category: "Everyday Essentials", english: "Good morning, how are you?", italian: "Buongiorno, come stai?" },
+  { level: "A1", category: "Everyday Essentials", english: "Good morning, I would like a coffee, please.", italian: "Buongiorno, vorrei un caffè, per favore." },
+
+  // Independent writing (last 2)
+  { level: "A1", category: "Everyday Essentials", english: "Hello, my name is {name}.", italian: "Ciao, mi chiamo {name}." },
+  { level: "A1", category: "Everyday Essentials", english: "I would like water, please.", italian: "Vorrei un'acqua, per favore." },
+
+
+  // ---------- A1 ESSENTIALS · SECTION 2: Food & Drink ----------
+  // Guided sentence builder (first 8)
+  { level: "A1", category: "Food & Drink", english: "I'm hungry.", italian: "Ho fame." },
+  { level: "A1", category: "Food & Drink", english: "I'm thirsty.", italian: "Ho sete." },
+  { level: "A1", category: "Food & Drink", english: "I eat a sandwich.", italian: "Mangio un panino." },
+  { level: "A1", category: "Food & Drink", english: "I eat pasta.", italian: "Mangio la pasta." },
+  { level: "A1", category: "Food & Drink", english: "I drink water.", italian: "Bevo l'acqua." },
+  { level: "A1", category: "Food & Drink", english: "I drink milk.", italian: "Bevo il latte." },
+  { level: "A1", category: "Food & Drink", english: "I would like a tea, please.", italian: "Vorrei un tè, per favore." },
+  { level: "A1", category: "Food & Drink", english: "I would like the bill, please.", italian: "Vorrei il conto, per favore." },
+  { level: "A1", category: "Food & Drink", english: "I would like a sandwich.", italian: "Vorrei un panino." },
+  { level: "A1", category: "Food & Drink", english: "I eat the cake.", italian: "Mangio la torta." },
+  { level: "A1", category: "Food & Drink", english: "I would like the bill, please.", italian: "Vorrei il conto, per favore." },
+
+  // Independent writing (last 3)
+
+
+  // ---------- A1 ESSENTIALS · SECTION 3: People & Family ----------
+  // Guided sentence builder (first 8)
+  { level: "A1", category: "People & Family", english: "Anna is my mother.", italian: "Anna è mia madre." },
+  { level: "A1", category: "People & Family", english: "Luca is my father.", italian: "Luca è mio padre." },
+  { level: "A1", category: "People & Family", english: "Marco is my brother.", italian: "Marco è mio fratello." },
+  { level: "A1", category: "People & Family", english: "Giulia is my sister.", italian: "Giulia è mia sorella." },
+  { level: "A1", category: "People & Family", english: "I have a brother.", italian: "Ho un fratello." },
+  { level: "A1", category: "People & Family", english: "I have a sister.", italian: "Ho una sorella." },
+  { level: "A1", category: "People & Family", english: "Paolo is a friend.", italian: "Paolo è un amico." },
+  { level: "A1", category: "People & Family", english: "My mother’s name is Anna.", italian: "Mia madre si chiama Anna." },
+
+  // Independent writing (last 3)
+  { level: "A1", category: "People & Family", english: "I have a brother.", italian: "Ho un fratello." },
+  { level: "A1", category: "People & Family", english: "Giulia is my sister.", italian: "Giulia è mia sorella." },
+  { level: "A1", category: "People & Family", english: "My mother’s name is Anna.", italian: "Mia madre si chiama Anna." },
+
+
+  // ---------- A1 ESSENTIALS · SECTION 4: At Home ----------
+  // Guided sentence builder (first 8)
+  { level: "A1", category: "At Home", english: "The house is big.", italian: "La casa è grande." },
+  { level: "A1", category: "At Home", english: "The room is small.", italian: "La stanza è piccola." },
+  { level: "A1", category: "At Home", english: "There is a table.", italian: "C'è un tavolo." },
+  { level: "A1", category: "At Home", english: "There is a chair.", italian: "C'è una sedia." },
+  { level: "A1", category: "At Home", english: "The kitchen is big.", italian: "La cucina è grande." },
+  { level: "A1", category: "At Home", english: "The bathroom is small.", italian: "Il bagno è piccolo." },
+  { level: "A1", category: "At Home", english: "There is a door.", italian: "C'è una porta." },
+  { level: "A1", category: "At Home", english: "My house is big.", italian: "La mia casa è grande." },
+
+  // Independent writing (last 5)
+  { level: "A1", category: "At Home", english: "The room is small.", italian: "La stanza è piccola." },
+  { level: "A1", category: "At Home", english: "There is a table.", italian: "C'è un tavolo." },
+  { level: "A1", category: "At Home", english: "The kitchen is big.", italian: "La cucina è grande." },
+  { level: "A1", category: "At Home", english: "The bathroom is small.", italian: "Il bagno è piccolo." },
+  { level: "A1", category: "At Home", english: "My house is big.", italian: "La mia casa è grande." },
+
+
+  // ---------- A1 DAILY LIFE · SECTION 1: Daily Routine ----------
+  // Guided sentence builder (first 8)
+  { level: "A1", category: "Daily Routine", english: "I wake up in the morning.", italian: "Mi sveglio la mattina." },
+  { level: "A1", category: "Daily Routine", english: "I eat breakfast in the morning.", italian: "Faccio colazione la mattina." },
+  { level: "A1", category: "Daily Routine", english: "I go to work.", italian: "Vado al lavoro." },
+  { level: "A1", category: "Daily Routine", english: "I work in the morning.", italian: "Lavoro la mattina." },
+  { level: "A1", category: "Daily Routine", english: "I study in the evening.", italian: "Studio la sera." },
+  { level: "A1", category: "Daily Routine", english: "I return home.", italian: "Torno a casa." },
+  { level: "A1", category: "Daily Routine", english: "I eat pasta in the evening.", italian: "Mangio la pasta la sera." },
+  { level: "A1", category: "Daily Routine", english: "I sleep at home.", italian: "Dormo a casa." },
+
+  // Independent writing (last 5)
+  { level: "A1", category: "Daily Routine", english: "I wake up in the morning.", italian: "Mi sveglio la mattina." },
+  { level: "A1", category: "Daily Routine", english: "I go to work.", italian: "Vado al lavoro." },
+  { level: "A1", category: "Daily Routine", english: "I study in the evening.", italian: "Studio la sera." },
+  { level: "A1", category: "Daily Routine", english: "I return home.", italian: "Torno a casa." },
+  { level: "A1", category: "Daily Routine", english: "I eat pasta in the evening.", italian: "Mangio la pasta la sera." },
+
+
+  // ---------- A1 ESSENTIALS · SECTION 5: Around Town ----------
+  // Guided sentence builder (first 8)
+  { level: "A1", category: "Around Town", english: "Where is the station?", italian: "Dov'è la stazione?" },
+  { level: "A1", category: "Around Town", english: "Where is the supermarket?", italian: "Dov'è il supermercato?" },
+  { level: "A1", category: "Around Town", english: "The restaurant is here.", italian: "Il ristorante è qui." },
+  { level: "A1", category: "Around Town", english: "The bar is there.", italian: "Il bar è lì." },
+  { level: "A1", category: "Around Town", english: "The station is near.", italian: "La stazione è vicina." },
+  { level: "A1", category: "Around Town", english: "The supermarket is far.", italian: "Il supermercato è lontano." },
+  { level: "A1", category: "Around Town", english: "I go to the restaurant.", italian: "Vado al ristorante." },
+  { level: "A1", category: "Around Town", english: "I go to the bar.", italian: "Vado al bar." },
+
+  // Independent writing (last 5)
+  { level: "A1", category: "Around Town", english: "Where is the station?", italian: "Dov'è la stazione?" },
+  { level: "A1", category: "Around Town", english: "The restaurant is here.", italian: "Il ristorante è qui." },
+  { level: "A1", category: "Around Town", english: "The bar is there.", italian: "Il bar è lì." },
+  { level: "A1", category: "Around Town", english: "The supermarket is far.", italian: "Il supermercato è lontano." },
+  { level: "A1", category: "Around Town", english: "I go to the restaurant.", italian: "Vado al ristorante." },
+
+  // ---------- A1 ESSENTIALS · SECTION 6: Simple Needs & Problems ----------
+  // Guided sentence builder (first 8)
+  { level: "A1", category: "Simple Needs & Problems", english: "I need water.", italian: "Ho bisogno di acqua." },
+  { level: "A1", category: "Simple Needs & Problems", english: "I need a ticket.", italian: "Ho bisogno di un biglietto." },
+  { level: "A1", category: "Simple Needs & Problems", english: "I don't understand.", italian: "Non capisco." },
+  { level: "A1", category: "Simple Needs & Problems", english: "Can you repeat, please?", italian: "Può ripetere, per favore?" },
+  { level: "A1", category: "Simple Needs & Problems", english: "I have a problem.", italian: "Ho un problema." },
+  { level: "A1", category: "Simple Needs & Problems", english: "Where is the bathroom?", italian: "Dov'è il bagno?" },
+  { level: "A1", category: "Simple Needs & Problems", english: "Where is the pharmacy?", italian: "Dov'è la farmacia?" },
+  { level: "A1", category: "Simple Needs & Problems", english: "Help, please.", italian: "Aiuto, per favore." },
+
+  // Independent writing (last 5)
+  { level: "A1", category: "Simple Needs & Problems", english: "Where is the pharmacy?", italian: "Dov'è la farmacia?" },
+  { level: "A1", category: "Simple Needs & Problems", english: "I don't understand.", italian: "Non capisco." },
+  { level: "A1", category: "Simple Needs & Problems", english: "Can you repeat, please?", italian: "Può ripetere, per favore?" },
+  { level: "A1", category: "Simple Needs & Problems", english: "Where is the bathroom?", italian: "Dov'è il bagno?" },
+  { level: "A1", category: "Simple Needs & Problems", english: "I have a problem.", italian: "Ho un problema." },
+
+  // ---------- FUTURE A1 CONTENT (not yet wired into the dashboard) ----------
+  { level: "A1", category: "Everyday Needs", english: "I'm hungry.", italian: "Ho fame." },
+  { level: "A1", category: "Everyday Needs", english: "I'm thirsty.", italian: "Ho sete." },
+  { level: "A1", category: "Everyday Needs", english: "Where is the bathroom?", italian: "Dov'è il bagno?" },
+  { level: "A1", category: "Everyday Needs", english: "I have a big book.", italian: "Ho un libro grande." },
+  { level: "A1", category: "Everyday Needs", english: "I have a small house.", italian: "Ho una casa piccola." },
+  { level: "A1", category: "Everyday Needs", english: "Where is my phone?", italian: "Dov'è il mio telefono?" },
+
+  // ---------- A1 DAILY LIFE · SECTION 2: Time & Schedules ----------
+  { level: "A1", category: "Time & Schedules", english: "Today I have an appointment.", italian: "Oggi ho un appuntamento." },
+  { level: "A1", category: "Time & Schedules", english: "Tomorrow I go to the station.", italian: "Domani vado alla stazione." },
+  { level: "A1", category: "Time & Schedules", english: "The train is at five.", italian: "Il treno è alle cinque." },
+  { level: "A1", category: "Time & Schedules", english: "The bus is here.", italian: "L'autobus è qui." },
+  { level: "A1", category: "Time & Schedules", english: "What time is the appointment?", italian: "A che ora è l'appuntamento?" },
+  { level: "A1", category: "Time & Schedules", english: "The appointment is at half past five.", italian: "L'appuntamento è alle cinque e mezza." },
+  { level: "A1", category: "Time & Schedules", english: "I arrive at five.", italian: "Arrivo alle cinque." },
+  { level: "A1", category: "Time & Schedules", english: "I arrive late.", italian: "Arrivo tardi." },
+  { level: "A1", category: "Time & Schedules", english: "Today I have an appointment.", italian: "Oggi ho un appuntamento." },
+  { level: "A1", category: "Time & Schedules", english: "What time is the appointment?", italian: "A che ora è l'appuntamento?" },
+  { level: "A1", category: "Time & Schedules", english: "The train is at five.", italian: "Il treno è alle cinque." },
+  { level: "A1", category: "Time & Schedules", english: "The appointment is at half past five.", italian: "L'appuntamento è alle cinque e mezza." },
+  { level: "A1", category: "Time & Schedules", english: "I arrive late.", italian: "Arrivo tardi." },
+
+  // ---------- A1 DAILY LIFE · SECTION 3: Work & Study ----------
+  { level: "A1", category: "Work & Study", english: "I have a lesson.", italian: "Ho una lezione." },
+  { level: "A1", category: "Work & Study", english: "I have an assignment.", italian: "Ho un compito." },
+  { level: "A1", category: "Work & Study", english: "The teacher is here.", italian: "L'insegnante è qui." },
+  { level: "A1", category: "Work & Study", english: "I study at school.", italian: "Studio a scuola." },
+  { level: "A1", category: "Work & Study", english: "I write with a pencil.", italian: "Scrivo con una matita." },
+  { level: "A1", category: "Work & Study", english: "I read on the computer.", italian: "Leggo sul computer." },
+  { level: "A1", category: "Work & Study", english: "The notebook is on the table.", italian: "Il quaderno è sul tavolo." },
+  { level: "A1", category: "Work & Study", english: "The pen is on the table.", italian: "La penna è sul tavolo." },
+  { level: "A1", category: "Work & Study", english: "I have a lesson.", italian: "Ho una lezione." },
+  { level: "A1", category: "Work & Study", english: "I study at school.", italian: "Studio a scuola." },
+  { level: "A1", category: "Work & Study", english: "I write with a pencil.", italian: "Scrivo con una matita." },
+  { level: "A1", category: "Work & Study", english: "The notebook is on the table.", italian: "Il quaderno è sul tavolo." },
+  { level: "A1", category: "Work & Study", english: "I have an assignment.", italian: "Ho un compito." },
+
+  // ---------- A1 DAILY LIFE · SECTION 4: Free Time ----------
+  { level: "A1", category: "Free Time", english: "I listen to music.", italian: "Ascolto musica." },
+  { level: "A1", category: "Free Time", english: "I listen to a song.", italian: "Ascolto una canzone." },
+  { level: "A1", category: "Free Time", english: "I go to the park.", italian: "Vado al parco." },
+  { level: "A1", category: "Free Time", english: "I take a walk.", italian: "Faccio una passeggiata." },
+  { level: "A1", category: "Free Time", english: "At the weekend I rest.", italian: "Nel weekend riposo." },
+  { level: "A1", category: "Free Time", english: "I go to the gym.", italian: "Vado in palestra." },
+  { level: "A1", category: "Free Time", english: "I play in the park.", italian: "Gioco al parco." },
+  { level: "A1", category: "Free Time", english: "I watch a film at home.", italian: "Guardo un film a casa." },
+  { level: "A1", category: "Free Time", english: "I listen to a song.", italian: "Ascolto una canzone." },
+  { level: "A1", category: "Free Time", english: "I take a walk.", italian: "Faccio una passeggiata." },
+  { level: "A1", category: "Free Time", english: "At the weekend I rest.", italian: "Nel weekend riposo." },
+  { level: "A1", category: "Free Time", english: "I go to the gym.", italian: "Vado in palestra." },
+  { level: "A1", category: "Free Time", english: "I watch a film at home.", italian: "Guardo un film a casa." },
+
+
+  // ---------- A1 PEOPLE & DESCRIPTIONS · SECTION 1: Appearance ----------
+  { level: "A1", category: "Appearance", english: "Marco is tall.", italian: "Marco è alto." },
+  { level: "A1", category: "Appearance", english: "Anna is short.", italian: "Anna è bassa." },
+  { level: "A1", category: "Appearance", english: "Marco is young.", italian: "Marco è giovane." },
+  { level: "A1", category: "Appearance", english: "Anna has long hair.", italian: "Anna ha i capelli lunghi." },
+  { level: "A1", category: "Appearance", english: "Marco has short hair.", italian: "Marco ha i capelli corti." },
+  { level: "A1", category: "Appearance", english: "Anna has blond hair.", italian: "Anna ha i capelli biondi." },
+  { level: "A1", category: "Appearance", english: "Marco has brown hair.", italian: "Marco ha i capelli castani." },
+  { level: "A1", category: "Appearance", english: "Marco has brown eyes.", italian: "Marco ha gli occhi castani." },
+  { level: "A1", category: "Appearance", english: "Anna is tall.", italian: "Anna è alta." },
+  { level: "A1", category: "Appearance", english: "Marco is short.", italian: "Marco è basso." },
+  { level: "A1", category: "Appearance", english: "Anna has short hair.", italian: "Anna ha i capelli corti." },
+  { level: "A1", category: "Appearance", english: "Marco has blond hair.", italian: "Marco ha i capelli biondi." },
+  { level: "A1", category: "Appearance", english: "Anna has brown eyes.", italian: "Anna ha gli occhi castani." },
+
+  // ---------- A1 PEOPLE & DESCRIPTIONS · SECTION 2: Personality ----------
+  { level: "A1", category: "Personality", english: "Marco is nice.", italian: "Marco è simpatico." },
+  { level: "A1", category: "Personality", english: "Anna is kind.", italian: "Anna è gentile." },
+  { level: "A1", category: "Personality", english: "Marco is friendly.", italian: "Marco è amichevole." },
+  { level: "A1", category: "Personality", english: "Anna is calm.", italian: "Anna è tranquilla." },
+  { level: "A1", category: "Personality", english: "Marco is shy.", italian: "Marco è timido." },
+  { level: "A1", category: "Personality", english: "Anna is serious.", italian: "Anna è seria." },
+  { level: "A1", category: "Personality", english: "Marco is very sociable.", italian: "Marco è molto socievole." },
+  { level: "A1", category: "Personality", english: "Anna is intelligent.", italian: "Anna è intelligente." },
+  { level: "A1", category: "Personality", english: "Marco is very nice.", italian: "Marco è molto simpatico." },
+  { level: "A1", category: "Personality", english: "Anna is friendly.", italian: "Anna è amichevole." },
+  { level: "A1", category: "Personality", english: "Marco is very kind.", italian: "Marco è molto gentile." },
+  { level: "A1", category: "Personality", english: "Anna is very calm.", italian: "Anna è molto tranquilla." },
+  { level: "A1", category: "Personality", english: "Marco is very intelligent.", italian: "Marco è molto intelligente." },
+
+  // ---------- A1 PEOPLE & DESCRIPTIONS · SECTION 3: Clothes & Colors ----------
+  { level: "A1", category: "Clothes & Colors", english: "Anna wears a red T-shirt.", italian: "Anna indossa una maglietta rossa." },
+  { level: "A1", category: "Clothes & Colors", english: "Marco wears a white shirt.", italian: "Marco indossa una camicia bianca." },
+  { level: "A1", category: "Clothes & Colors", english: "Anna wears a black jacket.", italian: "Anna indossa una giacca nera." },
+  { level: "A1", category: "Clothes & Colors", english: "Marco wears a blue jacket.", italian: "Marco indossa una giacca blu." },
+  { level: "A1", category: "Clothes & Colors", english: "Marco wears trousers.", italian: "Marco indossa i pantaloni." },
+  { level: "A1", category: "Clothes & Colors", english: "Anna wears shoes.", italian: "Anna indossa le scarpe." },
+  { level: "A1", category: "Clothes & Colors", english: "Marco wears a black T-shirt.", italian: "Marco indossa una maglietta nera." },
+  { level: "A1", category: "Clothes & Colors", english: "Anna wears a red shirt.", italian: "Anna indossa una camicia rossa." },
+  { level: "A1", category: "Clothes & Colors", english: "Anna wears a white T-shirt.", italian: "Anna indossa una maglietta bianca." },
+  { level: "A1", category: "Clothes & Colors", english: "Marco wears a blue shirt.", italian: "Marco indossa una camicia blu." },
+  { level: "A1", category: "Clothes & Colors", english: "Anna wears a black jacket.", italian: "Anna indossa una giacca nera." },
+  { level: "A1", category: "Clothes & Colors", english: "Marco wears trousers.", italian: "Marco indossa i pantaloni." },
+  { level: "A1", category: "Clothes & Colors", english: "Anna wears shoes.", italian: "Anna indossa le scarpe." },
+
+  // ---------- A1 PEOPLE & DESCRIPTIONS · SECTION 4: Describing People ----------
+  { level: "A1", category: "Describing People", english: "Marco is a tall man.", italian: "Marco è un uomo alto." },
+  { level: "A1", category: "Describing People", english: "Anna is a kind woman.", italian: "Anna è una donna gentile." },
+  { level: "A1", category: "Describing People", english: "Luca is a boy with glasses.", italian: "Luca è un ragazzo con gli occhiali." },
+  { level: "A1", category: "Describing People", english: "Sara is a girl with glasses.", italian: "Sara è una ragazza con gli occhiali." },
+  { level: "A1", category: "Describing People", english: "Marco has curly hair.", italian: "Marco ha i capelli ricci." },
+  { level: "A1", category: "Describing People", english: "Anna has straight hair.", italian: "Anna ha i capelli lisci." },
+  { level: "A1", category: "Describing People", english: "Marco is a man with a beard.", italian: "Marco è un uomo con la barba." },
+  { level: "A1", category: "Describing People", english: "Anna is a very kind person.", italian: "Anna è una persona molto gentile." },
+  { level: "A1", category: "Describing People", english: "Luca is also friendly.", italian: "Luca è anche simpatico." },
+  { level: "A1", category: "Describing People", english: "Sara is a young woman.", italian: "Sara è una donna giovane." },
+  { level: "A1", category: "Describing People", english: "Marco has curly hair.", italian: "Marco ha i capelli ricci." },
+  { level: "A1", category: "Describing People", english: "Anna is a woman with glasses.", italian: "Anna è una donna con gli occhiali." },
+  { level: "A1", category: "Describing People", english: "Luca is a tall boy.", italian: "Luca è un ragazzo alto." },
+
+  // ---------- A1 GETTING AROUND · SECTION 1: Transport ----------
+  { level: "A1", category: "Transport", english: "I take the bus.", italian: "Prendo l'autobus." },
+  { level: "A1", category: "Transport", english: "I take the train.", italian: "Prendo il treno." },
+  { level: "A1", category: "Transport", english: "I take the metro.", italian: "Prendo la metro." },
+  { level: "A1", category: "Transport", english: "I go on foot.", italian: "Vado a piedi." },
+  { level: "A1", category: "Transport", english: "I go by car.", italian: "Vado in macchina." },
+  { level: "A1", category: "Transport", english: "I go by bike.", italian: "Vado in bicicletta." },
+  { level: "A1", category: "Transport", english: "I go by scooter.", italian: "Vado in motorino." },
+  { level: "A1", category: "Transport", english: "I drive the car.", italian: "Guido la macchina." },
+  { level: "A1", category: "Transport", english: "I go by taxi.", italian: "Vado in taxi." },
+  { level: "A1", category: "Transport", english: "Where is the parking?", italian: "Dov'è il parcheggio?" },
+  { level: "A1", category: "Transport", english: "There is traffic.", italian: "C'è traffico." },
+  { level: "A1", category: "Transport", english: "Tomorrow I take the train.", italian: "Domani prendo il treno." },
+  { level: "A1", category: "Transport", english: "Today I go on foot.", italian: "Oggi vado a piedi." },
+
+  // ---------- A1 GETTING AROUND · SECTION 2: Directions ----------
+  { level: "A1", category: "Directions", english: "Turn right.", italian: "Gira a destra." },
+  { level: "A1", category: "Directions", english: "Turn left.", italian: "Gira a sinistra." },
+  { level: "A1", category: "Directions", english: "Go straight.", italian: "Vai dritto." },
+  { level: "A1", category: "Directions", english: "The station is on the right.", italian: "La stazione è a destra." },
+  { level: "A1", category: "Directions", english: "The bar is on the left.", italian: "Il bar è a sinistra." },
+  { level: "A1", category: "Directions", english: "The pharmacy is in front of the bar.", italian: "La farmacia è davanti al bar." },
+  { level: "A1", category: "Directions", english: "The station is behind the supermarket.", italian: "La stazione è dietro il supermercato." },
+  { level: "A1", category: "Directions", english: "Cross the street.", italian: "Attraversa la strada." },
+  { level: "A1", category: "Directions", english: "The pharmacy is next to the bar.", italian: "La farmacia è accanto al bar." },
+  { level: "A1", category: "Directions", english: "Turn right at the traffic light.", italian: "Gira a destra al semaforo." },
+  { level: "A1", category: "Directions", english: "Go straight.", italian: "Vai dritto." },
+  { level: "A1", category: "Directions", english: "Turn left.", italian: "Gira a sinistra." },
+  { level: "A1", category: "Directions", english: "The traffic light is here.", italian: "Il semaforo è qui." },
+
+  // ---------- A1 GETTING AROUND · SECTION 3: Tickets & Stations ----------
+  { level: "A1", category: "Tickets & Stations", english: "Where is the platform?", italian: "Dov'è il binario?" },
+  { level: "A1", category: "Tickets & Stations", english: "Where is the ticket office?", italian: "Dov'è la biglietteria?" },
+  { level: "A1", category: "Tickets & Stations", english: "The train leaves at five.", italian: "Il treno parte alle cinque." },
+  { level: "A1", category: "Tickets & Stations", english: "The train arrives at half past five.", italian: "Il treno arriva alle cinque e mezza." },
+  { level: "A1", category: "Tickets & Stations", english: "How much does the ticket cost?", italian: "Quanto costa il biglietto?" },
+  { level: "A1", category: "Tickets & Stations", english: "A ticket to Rome, please.", italian: "Un biglietto per Roma, per favore." },
+  { level: "A1", category: "Tickets & Stations", english: "Round trip, please.", italian: "Andata e ritorno, per favore." },
+  { level: "A1", category: "Tickets & Stations", english: "The train is late.", italian: "Il treno è in ritardo." },
+  { level: "A1", category: "Tickets & Stations", english: "The train is on time.", italian: "Il treno è in orario." },
+  { level: "A1", category: "Tickets & Stations", english: "Where is the platform?", italian: "Dov'è il binario?" },
+  { level: "A1", category: "Tickets & Stations", english: "A ticket to Rome, please.", italian: "Un biglietto per Roma, per favore." },
+  { level: "A1", category: "Tickets & Stations", english: "How much does the ticket cost?", italian: "Quanto costa il biglietto?" },
+  { level: "A1", category: "Tickets & Stations", english: "The train is late.", italian: "Il treno è in ritardo." },
+
+  // ---------- A1 GETTING AROUND · SECTION 4: Simple Travel ----------
+  { level: "A1", category: "Simple Travel", english: "Where is the airport?", italian: "Dov'è l'aeroporto?" },
+  { level: "A1", category: "Simple Travel", english: "Where is the hotel?", italian: "Dov'è l'albergo?" },
+  { level: "A1", category: "Simple Travel", english: "I have a suitcase.", italian: "Ho una valigia." },
+  { level: "A1", category: "Simple Travel", english: "I have the passport.", italian: "Ho il passaporto." },
+  { level: "A1", category: "Simple Travel", english: "Tomorrow I leave for Rome.", italian: "Domani parto per Roma." },
+  { level: "A1", category: "Simple Travel", english: "Where are you going?", italian: "Dove vai?" },
+  { level: "A1", category: "Simple Travel", english: "I go downtown.", italian: "Vado in centro." },
+  { level: "A1", category: "Simple Travel", english: "The hotel is downtown.", italian: "L'albergo è in centro." },
+  { level: "A1", category: "Simple Travel", english: "The flight is on time.", italian: "Il volo è in orario." },
+  { level: "A1", category: "Simple Travel", english: "Where is the room?", italian: "Dov'è la camera?" },
+  { level: "A1", category: "Simple Travel", english: "Tomorrow I leave for Rome.", italian: "Domani parto per Roma." },
+  { level: "A1", category: "Simple Travel", english: "The hotel is downtown.", italian: "L'albergo è in centro." },
+  { level: "A1", category: "Simple Travel", english: "The trip is tomorrow.", italian: "Il viaggio è domani." },
+
+  // ---------- A1 SHOPPING & SERVICES · SECTION 1: Numbers & Prices ----------
+  { level: "A1", category: "Numbers & Prices", english: "The coffee costs two euros.", italian: "Il caffè costa due euro." },
+  { level: "A1", category: "Numbers & Prices", english: "The ticket costs five euros.", italian: "Il biglietto costa cinque euro." },
+  { level: "A1", category: "Numbers & Prices", english: "The price is ten euros.", italian: "Il prezzo è dieci euro." },
+  { level: "A1", category: "Numbers & Prices", english: "The T-shirt costs twenty euros.", italian: "La maglietta costa venti euro." },
+  { level: "A1", category: "Numbers & Prices", english: "The jacket costs fifty euros.", italian: "La giacca costa cinquanta euro." },
+  { level: "A1", category: "Numbers & Prices", english: "The price is one hundred euros.", italian: "Il prezzo è cento euro." },
+  { level: "A1", category: "Numbers & Prices", english: "I would like two coffees.", italian: "Vorrei due caffè." },
+  { level: "A1", category: "Numbers & Prices", english: "I would like three coffees.", italian: "Vorrei tre caffè." },
+  { level: "A1", category: "Numbers & Prices", english: "The coffee costs five euros.", italian: "Il caffè costa cinque euro." },
+  { level: "A1", category: "Numbers & Prices", english: "The price is twenty euros.", italian: "Il prezzo è venti euro." },
+  { level: "A1", category: "Numbers & Prices", english: "The ticket costs ten euros.", italian: "Il biglietto costa dieci euro." },
+  { level: "A1", category: "Numbers & Prices", english: "The jacket costs fifty euros.", italian: "La giacca costa cinquanta euro." },
+  { level: "A1", category: "Numbers & Prices", english: "The price is one hundred euros.", italian: "Il prezzo è cento euro." },
+
+  // ---------- A1 SHOPPING & SERVICES · SECTION 2: In a Shop ----------
+  { level: "A1", category: "In a Shop", english: "The shop is open.", italian: "Il negozio è aperto." },
+  { level: "A1", category: "In a Shop", english: "The shop is closed.", italian: "Il negozio è chiuso." },
+  { level: "A1", category: "In a Shop", english: "I'm looking for a jacket.", italian: "Cerco una giacca." },
+  { level: "A1", category: "In a Shop", english: "I would like this T-shirt.", italian: "Vorrei questa maglietta." },
+  { level: "A1", category: "In a Shop", english: "How much does that jacket cost?", italian: "Quanto costa quella giacca?" },
+  { level: "A1", category: "In a Shop", english: "Can I see this jacket?", italian: "Posso vedere questa giacca?" },
+  { level: "A1", category: "In a Shop", english: "This jacket is expensive.", italian: "Questa giacca è cara." },
+  { level: "A1", category: "In a Shop", english: "This T-shirt is inexpensive.", italian: "Questa maglietta è economica." },
+  { level: "A1", category: "In a Shop", english: "I'm looking for a shirt.", italian: "Cerco una camicia." },
+  { level: "A1", category: "In a Shop", english: "Can I see that jacket?", italian: "Posso vedere quella giacca?" },
+  { level: "A1", category: "In a Shop", english: "This shop is open.", italian: "Questo negozio è aperto." },
+  { level: "A1", category: "In a Shop", english: "I would like this jacket.", italian: "Vorrei questa giacca." },
+  { level: "A1", category: "In a Shop", english: "That T-shirt is inexpensive.", italian: "Quella maglietta è economica." },
+
+  // ---------- A1 SHOPPING & SERVICES · SECTION 3: Clothes & Sizes ----------
+  { level: "A1", category: "Clothes & Sizes", english: "Where is the fitting room?", italian: "Dov'è il camerino?" },
+  { level: "A1", category: "Clothes & Sizes", english: "Can I try on this jacket?", italian: "Posso provare questa giacca?" },
+  { level: "A1", category: "Clothes & Sizes", english: "The size is medium.", italian: "La taglia è media." },
+  { level: "A1", category: "Clothes & Sizes", english: "The jacket is too tight.", italian: "La giacca è troppo stretta." },
+  { level: "A1", category: "Clothes & Sizes", english: "The jacket is too loose.", italian: "La giacca è troppo larga." },
+  { level: "A1", category: "Clothes & Sizes", english: "The T-shirt is long.", italian: "La maglietta è lunga." },
+  { level: "A1", category: "Clothes & Sizes", english: "The jacket is short.", italian: "La giacca è corta." },
+  { level: "A1", category: "Clothes & Sizes", english: "This jacket fits me.", italian: "Questa giacca mi sta bene." },
+  { level: "A1", category: "Clothes & Sizes", english: "This T-shirt is too tight.", italian: "Questa maglietta è troppo stretta." },
+  { level: "A1", category: "Clothes & Sizes", english: "Can I try on this T-shirt?", italian: "Posso provare questa maglietta?" },
+  { level: "A1", category: "Clothes & Sizes", english: "This jacket fits me.", italian: "Questa giacca mi sta bene." },
+  { level: "A1", category: "Clothes & Sizes", english: "The size is medium.", italian: "La taglia è media." },
+  { level: "A1", category: "Clothes & Sizes", english: "The jacket is too loose.", italian: "La giacca è troppo larga." },
+
+  // ---------- A1 SHOPPING & SERVICES · SECTION 4: Everyday Services ----------
+  { level: "A1", category: "Everyday Services", english: "Where is the post office?", italian: "Dov'è la posta?" },
+  { level: "A1", category: "Everyday Services", english: "Where is the bank?", italian: "Dov'è la banca?" },
+  { level: "A1", category: "Everyday Services", english: "Where is the laundry?", italian: "Dov'è la lavanderia?" },
+  { level: "A1", category: "Everyday Services", english: "Where is the hairdresser?", italian: "Dov'è il parrucchiere?" },
+  { level: "A1", category: "Everyday Services", english: "Where is the tobacconist?", italian: "Dov'è la tabaccheria?" },
+  { level: "A1", category: "Everyday Services", english: "I would like to send a parcel.", italian: "Vorrei spedire un pacco." },
+  { level: "A1", category: "Everyday Services", english: "I would like to collect a parcel.", italian: "Vorrei ritirare un pacco." },
+  { level: "A1", category: "Everyday Services", english: "Can I sign here?", italian: "Posso firmare qui?" },
+  { level: "A1", category: "Everyday Services", english: "I have a document.", italian: "Ho un documento." },
+  { level: "A1", category: "Everyday Services", english: "I have a form.", italian: "Ho un modulo." },
+  { level: "A1", category: "Everyday Services", english: "I would like to send a parcel.", italian: "Vorrei spedire un pacco." },
+  { level: "A1", category: "Everyday Services", english: "Can I sign here?", italian: "Posso firmare qui?" },
+  { level: "A1", category: "Everyday Services", english: "Where is the bank?", italian: "Dov'è la banca?" },
+
+  // ---------- A1 SHOPPING & SERVICES · SECTION 5: Paying & Asking for Help ----------
+  { level: "A1", category: "Paying & Asking for Help", english: "I would like to pay by card.", italian: "Vorrei pagare con la carta." },
+  { level: "A1", category: "Paying & Asking for Help", english: "I would like to pay in cash.", italian: "Vorrei pagare in contanti." },
+  { level: "A1", category: "Paying & Asking for Help", english: "Where is the checkout?", italian: "Dov'è la cassa?" },
+  { level: "A1", category: "Paying & Asking for Help", english: "I would like the receipt.", italian: "Vorrei la ricevuta." },
+  { level: "A1", category: "Paying & Asking for Help", english: "The change is wrong.", italian: "Il resto è sbagliato." },
+  { level: "A1", category: "Paying & Asking for Help", english: "The card doesn't work.", italian: "La carta non funziona." },
+  { level: "A1", category: "Paying & Asking for Help", english: "Can I exchange this jacket?", italian: "Posso cambiare questa giacca?" },
+  { level: "A1", category: "Paying & Asking for Help", english: "I would like a refund.", italian: "Vorrei un rimborso." },
+  { level: "A1", category: "Paying & Asking for Help", english: "I have a problem with the card.", italian: "Ho un problema con la carta." },
+  { level: "A1", category: "Paying & Asking for Help", english: "The receipt is wrong.", italian: "La ricevuta è sbagliata." },
+  { level: "A1", category: "Paying & Asking for Help", english: "I would like a refund.", italian: "Vorrei un rimborso." },
+  { level: "A1", category: "Paying & Asking for Help", english: "I would like to pay by card.", italian: "Vorrei pagare con la carta." },
+  { level: "A1", category: "Paying & Asking for Help", english: "The card doesn't work.", italian: "La carta non funziona." },
+
+  // ---------- A1 PLANS & SIMPLE COMMUNICATION · SECTION 1: Days & Dates ----------
+  { level: "A1", category: "Days & Dates", english: "What day is it?", italian: "Che giorno è?" },
+  { level: "A1", category: "Days & Dates", english: "Today is Monday.", italian: "Oggi è lunedì." },
+  { level: "A1", category: "Days & Dates", english: "Tomorrow is Tuesday.", italian: "Domani è martedì." },
+  { level: "A1", category: "Days & Dates", english: "The appointment is Wednesday.", italian: "L'appuntamento è mercoledì." },
+  { level: "A1", category: "Days & Dates", english: "The lesson is Thursday.", italian: "La lezione è giovedì." },
+  { level: "A1", category: "Days & Dates", english: "The trip is Friday.", italian: "Il viaggio è venerdì." },
+  { level: "A1", category: "Days & Dates", english: "The flight is Saturday.", italian: "Il volo è sabato." },
+  { level: "A1", category: "Days & Dates", english: "The shop is closed on Sunday.", italian: "Il negozio è chiuso domenica." },
+  { level: "A1", category: "Days & Dates", english: "The appointment is next week.", italian: "L'appuntamento è la prossima settimana." },
+  { level: "A1", category: "Days & Dates", english: "The trip is next week.", italian: "Il viaggio è la prossima settimana." },
+  { level: "A1", category: "Days & Dates", english: "Today is Sunday.", italian: "Oggi è domenica." },
+  { level: "A1", category: "Days & Dates", english: "The lesson is Tuesday.", italian: "La lezione è martedì." },
+  { level: "A1", category: "Days & Dates", english: "The shop is open on Saturday.", italian: "Il negozio è aperto sabato." },
+
+  // ---------- A1 PLANS & SIMPLE COMMUNICATION · SECTION 2: Weather ----------
+  { level: "A1", category: "Weather", english: "What's the weather like?", italian: "Che tempo fa?" },
+  { level: "A1", category: "Weather", english: "It's sunny today.", italian: "Oggi c'è il sole." },
+  { level: "A1", category: "Weather", english: "It's windy today.", italian: "Oggi c'è vento." },
+  { level: "A1", category: "Weather", english: "It's raining today.", italian: "Oggi piove." },
+  { level: "A1", category: "Weather", english: "It's snowing today.", italian: "Oggi nevica." },
+  { level: "A1", category: "Weather", english: "It's hot today.", italian: "Oggi fa caldo." },
+  { level: "A1", category: "Weather", english: "It's cold today.", italian: "Oggi fa freddo." },
+  { level: "A1", category: "Weather", english: "The weather is cloudy.", italian: "Il tempo è nuvoloso." },
+  { level: "A1", category: "Weather", english: "I need an umbrella.", italian: "Ho bisogno di un ombrello." },
+  { level: "A1", category: "Weather", english: "It's raining tomorrow.", italian: "Domani piove." },
+  { level: "A1", category: "Weather", english: "It's cold tomorrow.", italian: "Domani fa freddo." },
+  { level: "A1", category: "Weather", english: "It will be sunny tomorrow.", italian: "Domani c'è il sole." },
+  { level: "A1", category: "Weather", english: "The weather is cloudy today.", italian: "Oggi il tempo è nuvoloso." },
+
+  // ---------- A1 PLANS & SIMPLE COMMUNICATION · SECTION 3: Making Plans ----------
+  { level: "A1", category: "Making Plans", english: "Do you have time tonight?", italian: "Hai tempo stasera?" },
+  { level: "A1", category: "Making Plans", english: "Do you want to come?", italian: "Vuoi venire?" },
+  { level: "A1", category: "Making Plans", english: "Shall we go to the bar?", italian: "Andiamo al bar?" },
+  { level: "A1", category: "Making Plans", english: "Shall we go to the restaurant?", italian: "Andiamo al ristorante?" },
+  { level: "A1", category: "Making Plans", english: "Shall we go to the park?", italian: "Andiamo al parco?" },
+  { level: "A1", category: "Making Plans", english: "Shall we go together?", italian: "Andiamo insieme?" },
+  { level: "A1", category: "Making Plans", english: "When shall we meet?", italian: "Quando ci vediamo?" },
+  { level: "A1", category: "Making Plans", english: "What time shall we meet?", italian: "A che ora ci vediamo?" },
+  { level: "A1", category: "Making Plans", english: "See you at five.", italian: "Ci vediamo alle cinque." },
+  { level: "A1", category: "Making Plans", english: "See you tomorrow.", italian: "Ci vediamo domani." },
+  { level: "A1", category: "Making Plans", english: "See you tonight.", italian: "Ci vediamo stasera." },
+  { level: "A1", category: "Making Plans", english: "That works.", italian: "Va bene." },
+  { level: "A1", category: "Making Plans", english: "See you this afternoon.", italian: "Ci vediamo questo pomeriggio." },
+
+  // ---------- A1 PLANS & SIMPLE COMMUNICATION · SECTION 4: Invitations & Responses ----------
+  { level: "A1", category: "Invitations & Responses", english: "Sure.", italian: "Certo." },
+  { level: "A1", category: "Invitations & Responses", english: "I'd love to.", italian: "Volentieri." },
+  { level: "A1", category: "Invitations & Responses", english: "Sure, I'd love to.", italian: "Certo, volentieri." },
+  { level: "A1", category: "Invitations & Responses", english: "I'm sorry, I can't.", italian: "Mi dispiace, non posso." },
+  { level: "A1", category: "Invitations & Responses", english: "Unfortunately, I can't.", italian: "Purtroppo non posso." },
+  { level: "A1", category: "Invitations & Responses", english: "Maybe tomorrow.", italian: "Forse domani." },
+  { level: "A1", category: "Invitations & Responses", english: "Another time?", italian: "Un'altra volta?" },
+  { level: "A1", category: "Invitations & Responses", english: "I'll come gladly.", italian: "Vengo volentieri." },
+  { level: "A1", category: "Invitations & Responses", english: "I prefer tomorrow.", italian: "Preferisco domani." },
+  { level: "A1", category: "Invitations & Responses", english: "Agreed.", italian: "D'accordo." },
+  { level: "A1", category: "Invitations & Responses", english: "See you soon.", italian: "A presto." },
+  { level: "A1", category: "Invitations & Responses", english: "Sure, I'll come.", italian: "Certo, vengo." },
+  { level: "A1", category: "Invitations & Responses", english: "Maybe another time.", italian: "Forse un'altra volta." },
+
+  // ---------- A1 PLANS & SIMPLE COMMUNICATION · SECTION 5: Messages & Simple Communication ----------
+  { level: "A1", category: "Messages & Simple Communication", english: "Hello? (answering the phone)", italian: "Pronto?" },
+  { level: "A1", category: "Messages & Simple Communication", english: "Call me later.", italian: "Chiamami dopo." },
+  { level: "A1", category: "Messages & Simple Communication", english: "Call me tonight.", italian: "Chiamami stasera." },
+  { level: "A1", category: "Messages & Simple Communication", english: "Text me later.", italian: "Scrivimi dopo." },
+  { level: "A1", category: "Messages & Simple Communication", english: "Text me tomorrow.", italian: "Scrivimi domani." },
+  { level: "A1", category: "Messages & Simple Communication", english: "I'll call you later.", italian: "Ti chiamo dopo." },
+  { level: "A1", category: "Messages & Simple Communication", english: "I'll text you tonight.", italian: "Ti scrivo stasera." },
+  { level: "A1", category: "Messages & Simple Communication", english: "I'm here.", italian: "Sono qui." },
+  { level: "A1", category: "Messages & Simple Communication", english: "I'm arriving right away.", italian: "Arrivo subito." },
+  { level: "A1", category: "Messages & Simple Communication", english: "Let me know.", italian: "Fammi sapere." },
+  { level: "A1", category: "Messages & Simple Communication", english: "See you later.", italian: "Ci vediamo dopo." },
+  { level: "A1", category: "Messages & Simple Communication", english: "I'll call you now.", italian: "Ti chiamo adesso." },
+  { level: "A1", category: "Messages & Simple Communication", english: "Text me right away.", italian: "Scrivimi subito." },
+];

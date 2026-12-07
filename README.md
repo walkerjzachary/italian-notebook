@@ -4,10 +4,6 @@ A mobile app for learning Italian, built with React Native and Expo. It combines
 
 > **Status:** personal project, actively developed.
 
-<!-- Add a screenshot or short screen recording here, e.g.:
-![App screenshot](docs/screenshot.png)
--->
-
 ## Features
 
 - **Spaced repetition:** reviews are scheduled so items you find hard come back sooner
@@ -47,32 +43,14 @@ npm start         # start the Expo dev server
 
 ### Environment variables
 
-If a feature needs an API key, copy the example file and add your own key. Never commit real keys.
-
-```bash
-cp .env.example .env
-```
-
-<!-- Delete this section if the app needs no keys. If it does, create .env.example listing the variable names with empty values. -->
-
-## Project structure
-
-```
-[paste the output of your top-level folder listing here and add a short note on what each folder holds]
-```
-
 ## Roadmap
 
-- [ ] [next feature you plan to build]
-- [ ] [another idea]
+- [C1 level to application]
+- [social features to connect users]
 
 ## Notes on development
 
-Built with the help of AI coding assistants (Claude and Gemini), with all changes reviewed and integrated by hand.
-
-## License
-
-[MIT, or remove this section if you haven't added a license]
+Built with the help of AI coding assistants (Claude, Chatgpt and Gemini), with all changes reviewed and integrated by hand.
 
 ## Author
 

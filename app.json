@@ -2,17 +2,26 @@
   "expo": {
     "name": "The Italian Notebook",
     "slug": "the-italian-notebook",
+    "scheme": "theitaliannotebook",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "splash": {
-      "image": "./assets/splash.png",
+      "image": "./assets/startup_screen.png",
       "resizeMode": "contain",
       "backgroundColor": "#F4EFE6"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.walkerj.zachary.theitaliannotebook",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSBonjourServices": [
+          "_expo._tcp"
+        ],
+        "NSLocalNetworkUsageDescription": "The Italian Notebook uses your local network to connect to the development server running on your Mac."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -29,7 +38,9 @@
     },
     "plugins": [
       "expo-audio",
-      "expo-font"
+      "expo-font",
+      "expo-asset",
+      "expo-speech-recognition"
     ],
     "extra": {
       "eas": {

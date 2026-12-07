@@ -1,0 +1,348 @@
+// Authored grammar transformations. Each item unlocks only after the lesson in
+// `category` has been completed, so Transform practice never introduces a form
+// before the learner has met it in the course.
+export const transformations = [
+  // A1 — basic manipulation: negation and agreement.
+  {
+    id: 'a1-daily-negative-work', level: 'A1', category: 'Simple Needs & Problems',
+    source: 'Lavoro la mattina.', instruction: 'Make the sentence negative.',
+    answers: ['Non lavoro la mattina.'],
+    hints: ['Put non directly before the verb.', 'Keep the rest of the sentence unchanged: non + lavoro + la mattina.'],
+  },
+  {
+    id: 'a1-daily-negative-study', level: 'A1', category: 'Simple Needs & Problems',
+    source: 'Studio la sera.', instruction: 'Make the sentence negative.',
+    answers: ['Non studio la sera.'],
+    hints: ['Italian negation uses non before the verb.', 'Start with Non studio…'],
+  },
+  {
+    id: 'a1-home-gender-bathroom', level: 'A1', category: 'At Home',
+    source: 'La stanza è piccola.', instruction: 'Change “the room” to “the bathroom.”',
+    answers: ['Il bagno è piccolo.'],
+    hints: ['Bagno is masculine, so both the article and adjective must agree.', 'Use il bagno and change piccola to piccolo.'],
+  },
+  {
+    id: 'a1-appearance-feminine-alto', level: 'A1', category: 'Appearance',
+    source: 'Marco è alto.', instruction: 'Change Marco to Anna.',
+    answers: ['Anna è alta.'],
+    hints: ['The adjective must agree with Anna.', 'Change alto to alta.'],
+  },
+  {
+    id: 'a1-appearance-masculine-basso', level: 'A1', category: 'Appearance',
+    source: 'Anna è bassa.', instruction: 'Change Anna to Marco.',
+    answers: ['Marco è basso.'],
+    hints: ['The adjective must agree with Marco.', 'Change bassa to basso.'],
+  },
+  {
+    id: 'a1-personality-feminine-simpatico', level: 'A1', category: 'Personality',
+    source: 'Marco è simpatico.', instruction: 'Change Marco to Anna.',
+    answers: ['Anna è simpatica.'],
+    hints: ['Make the adjective feminine.', 'simpatico → simpatica'],
+  },
+  {
+    id: 'a1-personality-masculine-tranquillo', level: 'A1', category: 'Personality',
+    source: 'Anna è tranquilla.', instruction: 'Change Anna to Marco.',
+    answers: ['Marco è tranquillo.'],
+    hints: ['Make the adjective masculine.', 'tranquilla → tranquillo'],
+  },
+  {
+    id: 'a1-clothes-plural-agreement', level: 'A1', category: 'Clothes & Colors',
+    source: 'Ho una camicia rossa.', instruction: 'Change “a red shirt” to “black shoes.”',
+    answers: ['Ho le scarpe nere.'],
+    hints: ['Scarpe is feminine plural, so the article and color must be plural too.', 'Use le scarpe nere.'],
+  },
+  {
+    id: 'a1-family-gender-article', level: 'A1', category: 'People & Family',
+    source: 'Ho un fratello.', instruction: 'Change “brother” to “sister.”',
+    answers: ['Ho una sorella.'],
+    hints: ['Sorella is feminine singular.', 'un fratello → una sorella'],
+  },
+  {
+    id: 'a1-schedule-negative-have', level: 'A1', category: 'Time & Schedules',
+    source: 'Oggi ho un appuntamento.', instruction: 'Make the sentence negative.',
+    answers: ['Oggi non ho un appuntamento.'],
+    hints: ['Put non immediately before ho.', 'Oggi + non ho + un appuntamento.'],
+  },
+
+  // A2 — tense choice, questions, comparisons and sentence linking.
+  {
+    id: 'a2-recent-work-past', level: 'A2', category: 'Yesterday & Recent Events',
+    source: 'Oggi lavoro.', instruction: 'Change it to yesterday using the passato prossimo.',
+    answers: ['Ieri ho lavorato.'],
+    hints: ['Use avere as the helper for lavorare.', 'Ieri + ho + lavorato.'],
+  },
+  {
+    id: 'a2-recent-study-past', level: 'A2', category: 'Yesterday & Recent Events',
+    source: 'Oggi studio.', instruction: 'Change it to yesterday using the passato prossimo.',
+    answers: ['Ieri ho studiato.'],
+    hints: ['Use ho + the past participle.', 'studiare → ho studiato'],
+  },
+  {
+    id: 'a2-going-supermarket-past', level: 'A2', category: 'Going Places',
+    source: 'Vado al supermercato.', instruction: 'Say that you went there yesterday.',
+    answers: ['Ieri sono andato al supermercato.', 'Ieri sono andata al supermercato.'],
+    hints: ['Andare uses essere in the passato prossimo.', 'Use Ieri sono andato/a…'],
+  },
+  {
+    id: 'a2-going-return-past', level: 'A2', category: 'Going Places',
+    source: 'Torno a casa.', instruction: 'Say that you came back home last night.',
+    answers: ['Ieri sera sono tornato a casa.', 'Ieri sera sono tornata a casa.'],
+    hints: ['Tornare uses essere for this completed movement.', 'Ieri sera + sono tornato/a + a casa.'],
+  },
+  {
+    id: 'a2-past-question-film', level: 'A2', category: 'Asking About the Past',
+    source: 'Ho visto un film.', instruction: 'Ask the other person if they saw a film.',
+    answers: ['Hai visto un film?'],
+    hints: ['Change the helper from first person ho to second person hai.', 'Use Hai visto…?'],
+  },
+  {
+    id: 'a2-past-question-where', level: 'A2', category: 'Asking About the Past',
+    source: 'Sono andato a Roma.', instruction: 'Ask the other person where they went.',
+    answers: ['Dove sei andato?', 'Dove sei andata?'],
+    hints: ['Start with dove, then use second-person essere.', 'Dove + sei + andato/a?'],
+  },
+  {
+    id: 'a2-experience-ever', level: 'A2', category: 'Life Experiences',
+    source: 'Hai visto Roma?', instruction: 'Ask whether they have ever seen Rome.',
+    answers: ['Hai mai visto Roma?'],
+    hints: ['For “ever,” put mai after the helper verb.', 'Hai + mai + visto Roma?'],
+  },
+  {
+    id: 'a2-experience-never', level: 'A2', category: 'Life Experiences',
+    source: 'Ho visto Roma.', instruction: 'Say that you have never seen Rome.',
+    answers: ['Non ho mai visto Roma.'],
+    hints: ['Use non + helper + mai.', 'Non ho mai + past participle.'],
+  },
+  {
+    id: 'a2-experience-already', level: 'A2', category: 'Life Experiences',
+    source: 'Ho visto questo film.', instruction: 'Say that you have already seen this film.',
+    answers: ['Ho già visto questo film.'],
+    hints: ['Già normally comes just after the helper verb here.', 'Ho già visto…'],
+  },
+  {
+    id: 'a2-comparison-bigger', level: 'A2', category: 'Comparisons',
+    source: 'Roma è grande. Bologna è piccola.', instruction: 'Say that Rome is bigger than Bologna.',
+    answers: ['Roma è più grande di Bologna.'],
+    hints: ['Use più + adjective + di.', 'più grande di Bologna'],
+  },
+  {
+    id: 'a2-comparison-costs-more', level: 'A2', category: 'Comparisons',
+    source: 'Il caffè costa venti euro. Il tè costa dieci euro.', instruction: 'Say that coffee costs more than tea.',
+    answers: ['Il caffè costa più del tè.'],
+    hints: ['Use più di; di + il becomes del.', 'costa più del tè'],
+  },
+  {
+    id: 'a2-comparison-equal-height', level: 'A2', category: 'Comparisons',
+    source: 'Mio fratello è alto. Io sono alto.', instruction: 'Say that your brother is as tall as you.',
+    answers: ['Mio fratello è alto quanto me.'],
+    hints: ['Equality uses adjective + quanto.', 'alto quanto me'],
+  },
+  {
+    id: 'a2-intention-visit', level: 'A2', category: 'Intentions & Near Future',
+    source: 'Voglio visitare Roma.', instruction: 'Express this as an intention.',
+    answers: ['Ho intenzione di visitare Roma.'],
+    hints: ['Use ho intenzione di + infinitive.', 'Ho intenzione di visitare…'],
+  },
+  {
+    id: 'a2-intention-hope', level: 'A2', category: 'Intentions & Near Future',
+    source: 'Voglio tornare presto.', instruction: 'Express this as a hope instead.',
+    answers: ['Spero di tornare presto.'],
+    hints: ['Use spero di + infinitive.', 'Spero di tornare…'],
+  },
+  {
+    id: 'a2-future-work', level: 'A2', category: 'Future Simple',
+    source: 'Domani lavoro.', instruction: 'Put the verb in the future simple.',
+    answers: ['Domani lavorerò.'],
+    hints: ['Use the first-person future form of lavorare.', 'lavorare → lavorerò'],
+  },
+  {
+    id: 'a2-future-go', level: 'A2', category: 'Future Simple',
+    source: 'La settimana prossima vado a Roma.', instruction: 'Put the verb in the future simple.',
+    answers: ['La settimana prossima andrò a Roma.'],
+    hints: ['Andare has an irregular future stem.', 'vado → andrò'],
+  },
+  {
+    id: 'a2-future-be-home', level: 'A2', category: 'Future Simple',
+    source: 'Stasera sono a casa.', instruction: 'Put essere in the future simple.',
+    answers: ['Stasera sarò a casa.'],
+    hints: ['Use the first-person future of essere.', 'sono → sarò'],
+  },
+  {
+    id: 'a2-planning-we-go', level: 'A2', category: 'Planning Together',
+    source: 'Andrò al parco.', instruction: 'Change the subject from “I” to “we.”',
+    answers: ['Andremo al parco.'],
+    hints: ['Use the noi future ending.', 'andrò → andremo'],
+  },
+  {
+    id: 'a2-planning-we-see', level: 'A2', category: 'Planning Together',
+    source: 'Vedrò un film.', instruction: 'Change the subject from “I” to “we.”',
+    answers: ['Vedremo un film.'],
+    hints: ['Use the noi future form of vedere.', 'vedrò → vedremo'],
+  },
+  {
+    id: 'a2-appointments-ask-free', level: 'A2', category: 'Appointments & Changes',
+    source: 'Sono libero domani.', instruction: 'Ask the other person if they are free tomorrow.',
+    answers: ['Sei libero domani?', 'Sei libera domani?', 'Sei disponibile domani?'],
+    hints: ['Switch essere from sono to sei and keep it as a question.', 'Start with Sei…'],
+  },
+  {
+    id: 'a2-appointments-negative-work', level: 'A2', category: 'Appointments & Changes',
+    source: 'Mi va bene domani.', instruction: 'Say that tomorrow does not work for you.',
+    answers: ['Non mi va bene domani.'],
+    hints: ['Negate the whole expression with non.', 'Non mi va bene…'],
+  },
+  {
+    id: 'a2-prediction-probably-rain', level: 'A2', category: 'Predictions & Possibilities',
+    source: 'Domani pioverà.', instruction: 'Make the prediction less certain with “probably.”',
+    answers: ['Domani probabilmente pioverà.', 'Probabilmente domani pioverà.'],
+    hints: ['Add probabilmente to soften the prediction.', 'Domani probabilmente pioverà.'],
+  },
+  {
+    id: 'a2-prediction-maybe-snow', level: 'A2', category: 'Predictions & Possibilities',
+    source: 'Nevicherà domani.', instruction: 'Make the prediction less certain with “maybe.”',
+    answers: ['Forse nevicherà domani.'],
+    hints: ['Use forse before the prediction.', 'Forse + future simple.'],
+  },
+  {
+    id: 'a2-younger-live-imperfect', level: 'A2', category: 'When I Was Younger',
+    source: 'Abito a Roma.', instruction: 'Say that you lived there when you were young.',
+    answers: ['Quando ero giovane, abitavo a Roma.'],
+    hints: ['Both the background state and age context use the imperfetto.', 'Quando ero giovane, abitavo…'],
+  },
+  {
+    id: 'a2-routine-work-imperfect', level: 'A2', category: 'Past Routines',
+    source: 'La mattina lavoro in ufficio.', instruction: 'Change this into a past routine.',
+    answers: ['La mattina lavoravo in ufficio.'],
+    hints: ['Habitual past actions use the imperfetto.', 'lavoro → lavoravo'],
+  },
+  {
+    id: 'a2-routine-train-imperfect', level: 'A2', category: 'Past Routines',
+    source: 'La mattina prendo il treno.', instruction: 'Change this into a past routine.',
+    answers: ['La mattina prendevo il treno.'],
+    hints: ['Use the imperfetto for repeated past routines.', 'prendo → prendevo'],
+  },
+  {
+    id: 'a2-description-there-was', level: 'A2', category: 'What Things Were Like',
+    source: "C'è un ristorante vicino alla stazione.", instruction: 'Put the description in the past.',
+    answers: ["C'era un ristorante vicino alla stazione."],
+    hints: ['Use the imperfetto form of c’è.', "c'è → c'era"],
+  },
+  {
+    id: 'a2-while-combine-work-call', level: 'A2', category: 'While It Was Happening',
+    source: 'Lavoravo. Anna ha chiamato.', instruction: 'Combine the events with mentre.',
+    answers: ['Mentre lavoravo, ha chiamato Anna.', 'Mentre lavoravo, Anna ha chiamato.'],
+    hints: ['The ongoing background action follows mentre.', 'Mentre lavoravo, + completed event.'],
+  },
+  {
+    id: 'a2-background-hungry-result', level: 'A2', category: 'Background vs Completed Events',
+    source: 'Avevo fame. Ho mangiato una pizza.', instruction: 'Join the two events with quindi.',
+    answers: ['Avevo fame, quindi ho mangiato una pizza.'],
+    hints: ['Keep the background state in the imperfetto and the completed action in the passato prossimo.', 'Avevo fame, quindi ho mangiato…'],
+  },
+
+  // B1 — link ideas, soften requests and manipulate conditional structures.
+  {
+    id: 'b1-opinion-subjunctive-necessary', level: 'B1', category: 'What I Think',
+    source: 'È necessario studiare ogni giorno.', instruction: 'Introduce it with “I think that…”.',
+    answers: ['Penso che sia necessario studiare ogni giorno.'],
+    hints: ['After penso che, this course uses the subjunctive here.', 'Penso che + sia necessario…'],
+  },
+  {
+    id: 'b1-reason-siccome', level: 'B1', category: 'Giving Reasons',
+    source: 'Piove. Resto a casa.', instruction: 'Join the ideas using siccome.',
+    answers: ['Siccome piove, resto a casa.'],
+    hints: ['Siccome introduces the reason first.', 'Siccome piove, + result.'],
+  },
+  {
+    id: 'b1-reason-percio', level: 'B1', category: 'Giving Reasons',
+    source: 'Il ristorante costa troppo. Mangio a casa.', instruction: 'Join the ideas using perciò.',
+    answers: ['Il ristorante costa troppo, perciò mangio a casa.'],
+    hints: ['Perciò introduces the consequence.', 'reason + perciò + result'],
+  },
+  {
+    id: 'b1-contrast-anche-se', level: 'B1', category: 'Contrasting Ideas',
+    source: 'Costa di più. È più comodo.', instruction: 'Join the ideas with anche se.',
+    answers: ['Anche se costa di più, è più comodo.'],
+    hints: ['Anche se introduces the concession.', 'Anche se + first idea, + contrasting result.'],
+  },
+  {
+    id: 'b1-request-potrebbe', level: 'B1', category: 'Requests & Arrangements',
+    source: 'Può aiutarmi con questa valigia?', instruction: 'Make the request more polite with the conditional.',
+    answers: ['Potrebbe aiutarmi con questa valigia?'],
+    hints: ['Use the conditional form of potere.', 'Può → Potrebbe'],
+  },
+  {
+    id: 'b1-request-sarebbe-possible', level: 'B1', category: 'Requests & Arrangements',
+    source: 'È possibile cambiare posto?', instruction: 'Make the question more polite.',
+    answers: ['Sarebbe possibile cambiare posto?'],
+    hints: ['Use the conditional of essere.', 'È possibile…? → Sarebbe possibile…?'],
+  },
+  {
+    id: 'b1-condition-train', level: 'B1', category: 'When Plans Change',
+    source: 'Il treno è in ritardo. Prenderemo l\'autobus.', instruction: 'Combine the ideas as a real condition with se.',
+    answers: ["Se il treno è in ritardo, prenderemo l'autobus."],
+    hints: ['For a realistic condition, use se + present, then the future consequence.', 'Se il treno è in ritardo, + future.'],
+  },
+  {
+    id: 'b1-advice-if-i-were-you', level: 'B1', category: 'Giving Advice',
+    source: 'Parlerei prima con il tuo responsabile.', instruction: 'Frame the advice as “If I were you…”.',
+    answers: ['Se fossi in te, parlerei prima con il tuo responsabile.'],
+    hints: ['Use the fixed advice frame se fossi in te.', 'Se fossi in te, + conditional.'],
+  },
+  {
+    id: 'b1-options-conditional-risk', level: 'B1', category: 'Weighing the Options',
+    source: 'Partire senza un altro lavoro è rischioso.', instruction: 'Make it hypothetical with the conditional.',
+    answers: ['Partire senza avere un altro lavoro sarebbe rischioso.'],
+    hints: ['Use sarebbe to make the evaluation hypothetical.', '… sarebbe rischioso.'],
+  },
+  {
+    id: 'b1-agree-negative', level: 'B1', category: 'Agreeing & Disagreeing',
+    source: "Sono d'accordo con questa opinione.", instruction: 'Turn agreement into disagreement.',
+    answers: ["Non sono d'accordo con questa opinione."],
+    hints: ['Negate sono d’accordo with non.', "Non sono d'accordo…"],
+  },
+
+  // B2 — stance, uncertainty, concession and reported perspective.
+  {
+    id: 'b2-certainty-probable', level: 'B2', category: 'Degrees of Certainty',
+    source: 'La domanda aumenterà nei prossimi mesi.', instruction: 'Make the claim less certain using “it is likely that…”.',
+    answers: ['È probabile che la domanda aumenti nei prossimi mesi.'],
+    hints: ['È probabile che is followed by the subjunctive.', 'È probabile che + aumenti…'],
+  },
+  {
+    id: 'b2-certainty-unlikely', level: 'B2', category: 'Degrees of Certainty',
+    source: 'La situazione cambierà immediatamente.', instruction: 'Express that this is unlikely.',
+    answers: ['È improbabile che la situazione cambi immediatamente.'],
+    hints: ['Use è improbabile che + subjunctive.', 'cambierà → cambi after che.'],
+  },
+  {
+    id: 'b2-frame-viewpoint', level: 'B2', category: 'Framing a Position',
+    source: 'Il problema è più complesso di quanto sembri.', instruction: 'Frame the statement explicitly as your viewpoint.',
+    answers: ['A mio avviso, il problema è più complesso di quanto sembri.'],
+    hints: ['Use the stance marker a mio avviso.', 'A mio avviso, + statement.'],
+  },
+  {
+    id: 'b2-concession-sebbene', level: 'B2', category: 'Concession & Counterargument',
+    source: 'La proposta è interessante, ma non risolve il problema principale.', instruction: 'Rewrite it using sebbene.',
+    answers: ['Sebbene la proposta sia interessante, non risolve il problema principale.'],
+    hints: ['Sebbene triggers the subjunctive.', 'Sebbene la proposta sia interessante, …'],
+  },
+  {
+    id: 'b2-reported-future', level: 'B2', category: 'Reported Speech',
+    source: 'Marco ha detto: “Arriverò domani.”', instruction: 'Report the statement indirectly from a later point in time.',
+    answers: ['Marco ha detto che sarebbe arrivato il giorno seguente.'],
+    hints: ['A future seen from a past reporting point commonly becomes the conditional past-in-the-future form.', 'ha detto che + sarebbe arrivato…'],
+  },
+  {
+    id: 'b2-future-in-past-return', level: 'B2', category: 'Future in the Past',
+    source: 'Non sapeva: non tornerà mai in quella casa.', instruction: 'Express the future event from that past viewpoint.',
+    answers: ['Non sapeva che non sarebbe mai tornata in quella casa.', 'Non sapeva che non sarebbe mai tornato in quella casa.'],
+    hints: ['Future-in-the-past uses the conditional.', 'non sapeva che + non sarebbe mai tornato/a…'],
+  },
+  {
+    id: 'b2-tone-soften', level: 'B2', category: 'Tone & Register',
+    source: 'Devi cambiare il messaggio.', instruction: 'Make the statement less direct and more diplomatic.',
+    answers: ['Dovresti cambiare il messaggio.', 'Potresti cambiare il messaggio.'],
+    hints: ['Use a conditional form to soften the instruction.', 'Dovresti… or Potresti…'],
+  },
+];

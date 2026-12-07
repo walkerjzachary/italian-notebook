@@ -1,18 +1,18 @@
 # The Italian Notebook
 
-A mobile app for learning Italian, built with React Native and Expo. It combines a large CEFR-tagged sentence and word bank with spaced repetition, text-to-speech and interactive exercises.
+A mobile app for learning Italian, built with React Native and Expo. It combines over 5,000 CEFR-tagged sentence and word bank with spaced repetition, text-to-speech and interactive exercises.
 
 > **Status:** personal project, actively developed.
 
 ## Features
 
-- **Spaced repetition:** reviews are scheduled so items you find hard come back sooner
+- **Spaced Repetition:** reviews are scheduled so items you find hard come back sooner
 - **Leveled content:** a sentence and word bank tagged from A1 to C1 (CEFR)
 - **Text-to-speech:** hear Italian read aloud
 - **Tap-to-build mode:** assemble sentences from word tiles
-- **Speech recognition:** [describe how it's used, e.g. practicing pronunciation]
-- **3D / graphics:** [describe what the three.js component does]
-- **Offline-friendly storage:** progress is saved on the device with AsyncStorage
+- **Speech recognition:** shadowing practice (repeat after native audio) and voice-to-text input
+- **3D rewards:** collectible 3D coins earned for streaks and other milestones, rendered with three.js
+- **Offline-friendly storage:** Progress saved locally on the device
 
 ## Tech stack
 
@@ -20,7 +20,7 @@ A mobile app for learning Italian, built with React Native and Expo. It combines
 - React 19
 - react-native-reanimated for animation
 - expo-speech and expo-speech-recognition for audio features
-- three.js with @react-three/fiber and expo-gl for 3D
+- three.js with @react-three/fiber and expo-gl for the 3D coin rewards
 - AsyncStorage for local persistence
 
 ## Getting started
@@ -41,16 +41,14 @@ npm run android   # build and run on Android
 npm start         # start the Expo dev server
 ```
 
-### Environment variables
-
 ## Roadmap
 
-- [C1 level to application]
-- [social features to connect users]
+- [ ] Add C1-level content
+- [ ] Add social features to connect learners
 
 ## Notes on development
 
-Built with the help of AI coding assistants (Claude, Chatgpt and Gemini), with all changes reviewed and integrated by hand.
+Built with the help of AI coding assistants (Claude, ChatGPT and Gemini), with all changes reviewed and integrated by hand.
 
 ## Author
 

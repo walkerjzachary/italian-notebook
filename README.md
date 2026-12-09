@@ -6,12 +6,13 @@ A mobile app for learning Italian, built with React Native and Expo. It combines
 
 ## Screenshots
 
-<p align="center">
-  <img src="screenshots/home.png" width="200" />
-  <img src="screenshots/vocabulary.png" width="200" />
-  <img src="screenshots/lessons.png" width="200" />
-  <img src="screenshots/progress.png" width="200" />
-</p>
+![Home Screen](screenshots/home.PNG)
+
+![Lessons Screen](screenshots/lessons.PNG)
+
+![Progress Screen](screenshots/progress.PNG)
+
+![Vocabulary Screen](screenshots/vocabulary.PNG)
 
 ## Features
 

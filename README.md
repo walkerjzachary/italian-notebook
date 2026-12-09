@@ -4,6 +4,15 @@ A mobile app for learning Italian, built with React Native and Expo. It combines
 
 > **Status:** personal project, actively developed.
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/home.png" width="200" />
+  <img src="screenshots/vocabulary.png" width="200" />
+  <img src="screenshots/lessons.png" width="200" />
+  <img src="screenshots/progress.png" width="200" />
+</p>
+
 ## Features
 
 - **Spaced Repetition:** reviews are scheduled so items you find hard come back sooner
